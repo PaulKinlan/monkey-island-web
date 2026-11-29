@@ -9,6 +9,6 @@
     "test": "node tests/run-tests.mjs"
   },
   "devDependencies": {
-    "puppeteer": "^25.18.1"
+    "puppeteer": "^25.19.0"
   }
 }
